@@ -1,0 +1,143 @@
+.page {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 48px 24px 96px;
+}
+
+.page-header h1 {
+  font-size: 2rem;
+  margin: 0 0 12px;
+  color: var(--carbon-void);
+}
+
+.page-header p {
+  color: var(--asphalt);
+  line-height: 1.6;
+  max-width: 60ch;
+}
+
+.page-header code {
+  background: var(--ceramic-node);
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: var(--kinetic-cobalt);
+  font-weight: 600;
+}
+
+.loop-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 0.9rem;
+  color: var(--asphalt);
+  cursor: pointer;
+}
+
+main section {
+  margin-top: 56px;
+}
+
+main h2 {
+  font-size: 1.1rem;
+  color: var(--carbon-void);
+  margin-bottom: 16px;
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.swatch {
+  border-radius: 16px;
+  padding: 40px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.swatch-light {
+  background: var(--photon);
+  border: 1px solid var(--chassis);
+}
+
+.swatch-dark {
+  background: var(--carbon-void);
+}
+
+.swatch-label {
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+
+.swatch-light .swatch-label {
+  color: var(--asphalt);
+}
+
+.swatch-dark .swatch-label {
+  color: var(--chassis);
+}
+
+.size-row {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.size-row + .size-row {
+  margin-top: 12px;
+}
+
+.size-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+}
+
+.size-row.swatch-light .size-cell {
+  color: var(--asphalt);
+}
+
+.size-row.swatch-dark .size-cell {
+  color: var(--chassis);
+}
+
+.context-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.context-card + .context-card {
+  margin-top: 12px;
+}
+
+.context-card.swatch-light {
+  color: var(--carbon-void);
+  padding: 16px 20px;
+}
+
+.context-card.swatch-dark {
+  color: var(--photon);
+  padding: 16px 20px;
+}
+
+.code-block {
+  background: var(--carbon-void);
+  color: var(--ceramic-node);
+  padding: 20px;
+  border-radius: 10px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}

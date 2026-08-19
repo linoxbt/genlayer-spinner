@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <title>GenLayer Spinner — source artwork</title>
+  <desc>Static composition: GenLayer mark centered inside a Kinetic Cobalt comet-trail ring and a thinner secondary depth ring. The Lottie animation rotates the two ring groups continuously and breathes the mark's scale/opacity; this file is the resting (frame 0) pose.</desc>
+  <g id="secondary-ring" fill="none" stroke="#606060" stroke-width="3" stroke-linecap="round" opacity="0.35">
+    <path d="M 120.00 36.00 A 84 84 0 1 1 40.11 145.96" />
+  </g>
+  <g id="primary-ring" fill="none" stroke="#110FFF" stroke-width="9" stroke-linecap="round">
+    <path d="M 120.00 16.00 A 104 104 0 1 1 48.81 44.19" />
+  </g>
+  <g id="genlayer-mark" fill="#070707">
+    <polygon points="116.07,108.43 102.01,137.98 115.25,144.59 78.45,159.07 116.07,80.93" />
+    <polygon points="123.93,108.43 137.99,137.98 124.75,144.59 161.55,159.07 123.93,80.93" />
+    <polygon points="119.80,118.14 128.03,134.43 119.80,138.47 112.00,134.41" />
+  </g>
+</svg>
